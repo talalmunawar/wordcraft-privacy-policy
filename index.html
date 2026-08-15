@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Word Craft</title>
+<meta name="description" content="Privacy Policy for the Word Craft Android game (com.voxiragloballlc.wordcraft) by Voxira Global LLC. Word Craft collects no personal data and stores progress only on your device.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#FBF7F0">
+<link rel="canonical" href="./privacy-policy.html">
+<style>
+/* ==========================================================================
+   Word Craft — Privacy Policy
+   Self-contained. No external fonts, scripts, analytics or network requests.
+   ========================================================================== */
+
+:root{
+  --paper:#FBF7F0;
+  --paper-2:#F4EDE1;
+  --card:#FFFFFF;
+  --ink:#1A1714;
+  --ink-2:#3D362E;
+  --muted:#6E655A;
+  --rule:#E3DACB;
+  --tile:#1F6F5C;
+  --tile-ink:#FFFFFF;
+  --gold:#B8862B;
+  --radius:10px;
+  --measure:68ch;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink-2);
+  font-family:"Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, sans-serif;
+  font-size:16.5px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+
+.serif{
+  font-family:Georgia, "Iowan Old Style", "Palatino Linotype", Palatino,
+              "Times New Roman", serif;
+}
+
+a{color:var(--tile);text-decoration:underline;text-underline-offset:2px;
+  text-decoration-thickness:1px;text-decoration-color:rgba(31,111,92,.35)}
+a:hover{text-decoration-color:var(--tile)}
+a:focus-visible{outline:2px solid var(--tile);outline-offset:3px;border-radius:3px}
+
+/* ---------- letter tile ------------------------------------------------- */
+
+.tile{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  width:34px;height:34px;
+  background:var(--tile);
+  color:var(--tile-ink);
+  border-radius:6px;
+  font-weight:700;
+  font-size:17px;
+  line-height:1;
+  box-shadow:0 2px 0 rgba(0,0,0,.16);
+  flex:0 0 auto;
+  user-select:none;
+}
+.tile sub{
+  position:absolute;
+  right:3px;bottom:1px;
+  font-size:8.5px;
+  font-weight:600;
+  opacity:.72;
+  line-height:1;
+}
+
+/* ---------- masthead ---------------------------------------------------- */
+
+.masthead{
+  background:
+    repeating-linear-gradient(90deg,
+      rgba(31,111,92,.05) 0 1px, transparent 1px 46px),
+    var(--paper-2);
+  border-bottom:1px solid var(--rule);
+  padding:52px 24px 44px;
+}
+.masthead-inner{max-width:1160px;margin:0 auto}
+
+.wordmark{
+  display:flex;gap:6px;margin:0 0 26px;
+  flex-wrap:wrap;
+}
+
+.eyebrow{
+  font-size:11.5px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin:0 0 12px;
+  font-weight:600;
+}
+
+h1{
+  font-size:clamp(2rem, 5vw, 3.05rem);
+  line-height:1.1;
+  letter-spacing:-.018em;
+  font-weight:700;
+  color:var(--ink);
+  margin:0 0 16px;
+  max-width:20ch;
+}
+
+.lede{
+  color:var(--muted);
+  max-width:60ch;
+  margin:0 0 28px;
+  font-size:1.04rem;
+}
+
+.facts{
+  display:flex;flex-wrap:wrap;gap:0;
+  padding:0;margin:0;list-style:none;
+  border-top:1px solid var(--rule);
+}
+.facts li{
+  padding:14px 26px 0 0;
+  margin-right:26px;
+  border-right:1px solid var(--rule);
+  font-size:14px;
+}
+.facts li:last-child{border-right:0;margin-right:0;padding-right:0}
+.facts b{
+  display:block;
+  font-size:10.5px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:600;
+  margin-bottom:1px;
+}
+.facts span{color:var(--ink);font-weight:600}
+
+/* ---------- layout ------------------------------------------------------ */
+
+.shell{
+  max-width:1160px;
+  margin:0 auto;
+  padding:0 24px 88px;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 240px;
+  gap:60px;
+  align-items:start;
+}
+
+main{padding-top:44px;max-width:var(--measure)}
+
+/* ---------- contents ---------------------------------------------------- */
+
+.toc{
+  position:sticky;
+  top:32px;
+  padding:48px 0 0;
+  order:2;
+}
+.toc-inner{
+  background:var(--card);
+  border:1px solid var(--rule);
+  border-radius:var(--radius);
+  padding:18px 20px;
+}
+.toc h2{
+  font-size:10.5px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:700;
+  margin:0 0 12px;
+}
+.toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}
+.toc li{counter-increment:toc}
+.toc a{
+  display:flex;
+  gap:9px;
+  padding:5px 0;
+  font-size:13.5px;
+  line-height:1.4;
+  color:var(--muted);
+  text-decoration:none;
+}
+.toc a::before{
+  content:counter(toc, upper-alpha);
+  flex:0 0 16px;
+  text-align:center;
+  font-size:10.5px;
+  font-weight:700;
+  color:var(--muted);
+  background:var(--paper-2);
+  border-radius:3px;
+  line-height:16px;
+  height:16px;
+  margin-top:3px;
+  transition:background .15s ease,color .15s ease;
+}
+.toc a:hover{color:var(--ink)}
+.toc a.active{color:var(--ink);font-weight:600}
+.toc a.active::before{background:var(--tile);color:#fff}
+
+/* ---------- body -------------------------------------------------------- */
+
+section{padding:0 0 38px;scroll-margin-top:24px}
+section + section{border-top:1px solid var(--rule);padding-top:36px}
+
+h2.head{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  font-size:1.42rem;
+  letter-spacing:-.012em;
+  font-weight:700;
+  color:var(--ink);
+  margin:0 0 14px;
+}
+h3{
+  font-size:1rem;
+  font-weight:700;
+  color:var(--ink);
+  margin:24px 0 6px;
+}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin:0 0 7px}
+li::marker{color:var(--tile)}
+strong{color:var(--ink);font-weight:650}
+
+.pull{
+  border-left:3px solid var(--tile);
+  background:var(--card);
+  border-radius:0 var(--radius) var(--radius) 0;
+  padding:16px 20px;
+  margin:0 0 20px;
+  font-size:15.5px;
+  color:var(--muted);
+}
+.pull strong{color:var(--ink)}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--rule);
+  border-radius:var(--radius);
+  padding:20px 22px;
+  margin:0 0 20px;
+}
+.pairs{
+  display:grid;
+  grid-template-columns:auto 1fr;
+  gap:11px 24px;
+  margin:0;
+  font-size:15px;
+}
+.pairs dt{
+  color:var(--muted);
+  font-size:10.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-weight:700;
+  padding-top:4px;
+}
+.pairs dd{margin:0;word-break:break-word;color:var(--ink)}
+
+/* data-safety table */
+.table-wrap{overflow-x:auto;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:460px}
+caption{
+  text-align:left;color:var(--muted);font-size:12.5px;padding:0 0 10px;
+}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--rule)}
+th{
+  font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  font-weight:700;color:var(--muted);background:var(--paper-2);
+}
+td:first-child{color:var(--ink)}
+td.no{color:var(--tile);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+
+/* ---------- footer ------------------------------------------------------ */
+
+footer{
+  border-top:1px solid var(--rule);
+  background:var(--paper-2);
+  padding:30px 24px 56px;
+  color:var(--muted);
+  font-size:13.5px;
+}
+.footer-inner{
+  max-width:1160px;margin:0 auto;
+  display:flex;flex-wrap:wrap;gap:12px 30px;
+  align-items:baseline;justify-content:space-between;
+}
+
+/* ---------- responsive -------------------------------------------------- */
+
+@media (max-width:920px){
+  .shell{grid-template-columns:1fr;gap:0;padding-bottom:56px}
+  .toc{position:static;order:1;padding:26px 0 0}
+  .toc-inner{padding:16px 18px}
+  .toc ol{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+    gap:0 14px;
+  }
+  main{order:2;padding-top:34px}
+}
+
+@media (max-width:520px){
+  .masthead{padding:38px 20px 32px}
+  .shell{padding-left:20px;padding-right:20px}
+  .facts li{
+    border-right:0;padding-right:0;margin-right:0;
+    flex:0 0 46%;padding-top:12px;
+  }
+  .pairs{grid-template-columns:1fr;gap:2px 0}
+  .pairs dd{margin-bottom:10px}
+  .toc ol{grid-template-columns:1fr}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important}
+}
+
+@media print{
+  body{background:#fff}
+  .toc,.wordmark,footer{display:none}
+  .shell{grid-template-columns:1fr;padding:0}
+  .card,.pull{border-color:#ccc;background:#fff}
+  a{color:#000;text-decoration:none}
+  .tile{background:#fff;color:#000;border:1px solid #000;box-shadow:none}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+
+    <div class="wordmark" aria-label="Word Craft">
+      <span class="tile" aria-hidden="true">W<sub>4</sub></span>
+      <span class="tile" aria-hidden="true">O<sub>1</sub></span>
+      <span class="tile" aria-hidden="true">R<sub>1</sub></span>
+      <span class="tile" aria-hidden="true">D<sub>2</sub></span>
+      <span class="tile" aria-hidden="true">C<sub>3</sub></span>
+      <span class="tile" aria-hidden="true">R<sub>1</sub></span>
+      <span class="tile" aria-hidden="true">A<sub>1</sub></span>
+      <span class="tile" aria-hidden="true">F<sub>4</sub></span>
+      <span class="tile" aria-hidden="true">T<sub>1</sub></span>
+    </div>
+
+    <p class="eyebrow">Privacy Policy</p>
+    <h1 class="serif">We do not collect your words, or anything else.</h1>
+    <p class="lede">
+      Word Craft is a puzzle game that runs entirely on your own device. There
+      are no accounts, no servers and no tracking, so there is no personal
+      information for us to gather, transmit, sell or lose.
+    </p>
+
+    <ul class="facts">
+      <li><b>Effective</b><span>16 August 2026</span></li>
+      <li><b>Version</b><span>1.0</span></li>
+      <li><b>Developer</b><span>Voxira Global LLC</span></li>
+      <li><b>Package</b><span>com.voxiragloballlc.wordcraft</span></li>
+    </ul>
+
+  </div>
+</header>
+
+<div class="shell">
+
+  <nav class="toc" aria-label="Contents">
+    <div class="toc-inner">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#scope">Scope of this policy</a></li>
+        <li><a href="#who">Who we are</a></li>
+        <li><a href="#collect">Data we collect</a></li>
+        <li><a href="#device">Data on your device</a></li>
+        <li><a href="#safety">Data safety summary</a></li>
+        <li><a href="#permissions">Permissions</a></li>
+        <li><a href="#third-parties">Third-party services</a></li>
+        <li><a href="#children">Children&rsquo;s privacy</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#retention">Retention &amp; deletion</a></li>
+        <li><a href="#rights">Your rights</a></li>
+        <li><a href="#changes">Changes</a></li>
+        <li><a href="#contact">Contact us</a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="scope">
+      <h2 class="head"><span class="tile" aria-hidden="true">A<sub>1</sub></span> Scope of this policy</h2>
+      <p>
+        This Privacy Policy explains how <strong>Voxira Global LLC</strong>
+        (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) handles information in
+        connection with the mobile game <strong>Word Craft</strong>, distributed on
+        Google Play under the package name
+        <strong>com.voxiragloballlc.wordcraft</strong>.
+      </p>
+      <p>
+        It applies to the app only. It does not apply to the Google Play Store itself,
+        or to any other website, service or application you may use. By downloading or
+        playing Word Craft, you agree to the practices described here.
+      </p>
+    </section>
+
+    <section id="who">
+      <h2 class="head"><span class="tile" aria-hidden="true">B<sub>3</sub></span> Who we are</h2>
+      <div class="card">
+        <dl class="pairs">
+          <dt>Developer</dt>
+          <dd>Voxira Global LLC</dd>
+          <dt>Application</dt>
+          <dd>Word Craft</dd>
+          <dt>Package</dt>
+          <dd>com.voxiragloballlc.wordcraft</dd>
+          <dt>Contact</dt>
+          <dd><a href="mailto:ramii67757@gmail.com">ramii67757@gmail.com</a></dd>
+          <dt>Platform</dt>
+          <dd>Android, distributed through Google Play</dd>
+        </dl>
+      </div>
+      <p>
+        Under applicable data protection law, Voxira Global LLC is the party responsible
+        for this application. Because the app processes no personal data, and because we
+        operate no servers that receive data from it, that responsibility is limited to
+        the app as installed on your device.
+      </p>
+    </section>
+
+    <section id="collect">
+      <h2 class="head"><span class="tile" aria-hidden="true">C<sub>3</sub></span> Data we collect</h2>
+      <div class="pull">
+        <strong>We collect nothing.</strong> Word Craft does not collect, request,
+        transmit, sell or share any personal or sensitive user data whatsoever.
+      </div>
+      <p>Specifically, the app does <strong>not</strong> collect or process:</p>
+      <ul>
+        <li>Names, email addresses, phone numbers, usernames or passwords</li>
+        <li>Location data, whether precise or approximate</li>
+        <li>Contacts, calendar entries, photos, videos, audio or files</li>
+        <li>Device identifiers, advertising identifiers or lists of installed apps</li>
+        <li>Usage analytics, behavioural profiles, crash reports or diagnostics</li>
+        <li>Payment card or other financial information</li>
+      </ul>
+      <p>
+        There is no registration, no sign-in, no cloud save and no user profile. The
+        puzzles and the word dictionary are bundled inside the app itself, so nothing
+        needs to be fetched while you play.
+      </p>
+    </section>
+
+    <section id="device">
+      <h2 class="head"><span class="tile" aria-hidden="true">D<sub>2</sub></span> Data stored on your device</h2>
+      <p>
+        So that your progress survives closing the app, Word Craft saves a small amount
+        of game state in Android&rsquo;s private per-app storage. This information is
+        written locally, is readable only by the app itself, and is never uploaded
+        anywhere.
+      </p>
+      <ul>
+        <li>Current level, unlocked levels and completed levels</li>
+        <li>Words you have found, stars earned and best scores</li>
+        <li>Coin balance and hint quantities</li>
+        <li>Achievements and gameplay statistics</li>
+        <li>Preferences such as theme, text size and accessibility options</li>
+      </ul>
+      <p>
+        None of this identifies you or anyone else. It is game state, not personal
+        information, and it remains on your device until you choose to remove it.
+      </p>
+    </section>
+
+    <section id="safety">
+      <h2 class="head"><span class="tile" aria-hidden="true">E<sub>1</sub></span> Data safety summary</h2>
+      <p>
+        The table below mirrors the Data safety declarations submitted for Word Craft in
+        Google Play Console.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <caption>Declared data handling for Word Craft</caption>
+          <thead>
+            <tr>
+              <th scope="col">Data type</th>
+              <th scope="col">Collected</th>
+              <th scope="col">Shared</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Personal info</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Location</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Financial info</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Messages, photos, audio, files</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Contacts and calendar</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>App activity and in-app search history</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Device or other identifiers</td><td class="no">No</td><td class="no">No</td></tr>
+            <tr><td>Crash logs and diagnostics</td><td class="no">No</td><td class="no">No</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Data is not encrypted in transit for the straightforward reason that no data is
+        ever transmitted. Likewise there is no data deletion request process, because we
+        hold nothing to delete &mdash; see
+        <a href="#retention">Retention and deletion</a> for how to clear local game
+        state yourself.
+      </p>
+    </section>
+
+    <section id="permissions">
+      <h2 class="head"><span class="tile" aria-hidden="true">F<sub>4</sub></span> Permissions</h2>
+      <p>
+        Word Craft requests <strong>no runtime permissions</strong>. It cannot access
+        your camera, microphone, location, contacts, storage or files. At no point will
+        the app ask you to grant access to anything on your device.
+      </p>
+      <p>
+        The released build declares a single permission added automatically by the
+        Android build tooling,
+        <strong>com.voxiragloballlc.wordcraft.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</strong>.
+        As the package-name prefix indicates, it is scoped to this app alone. It is a
+        normal, non-sensitive permission, is not shown to you at install time, and
+        grants no access to your device or your data. It exists solely so that
+        components inside the app can send messages to one another without exposing
+        them to other applications.
+      </p>
+    </section>
+
+    <section id="third-parties">
+      <h2 class="head"><span class="tile" aria-hidden="true">G<sub>2</sub></span> Third-party services</h2>
+      <p>The app integrates no third-party SDKs. There is no:</p>
+      <ul>
+        <li>Advertising network or ad mediation service</li>
+        <li>Analytics, attribution or marketing service</li>
+        <li>Crash-reporting or performance-monitoring service</li>
+        <li>Social login, social sharing or leaderboard service</li>
+        <li>In-app purchase or payment processing</li>
+      </ul>
+      <p>
+        Coins and hints in Word Craft are in-game items earned by playing. They have no
+        real-world value, cannot be purchased with money, and cannot be exchanged,
+        transferred or redeemed.
+      </p>
+      <p>
+        Google Play may collect its own information when you download, update or review
+        the app. That processing is governed by
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s
+        Privacy Policy</a> and is outside our control.
+      </p>
+    </section>
+
+    <section id="children">
+      <h2 class="head"><span class="tile" aria-hidden="true">H<sub>4</sub></span> Children&rsquo;s privacy</h2>
+      <p>
+        Word Craft is suitable for all ages and is designed to comply with the Google
+        Play Families Policy, the Children&rsquo;s Online Privacy Protection Act (COPPA)
+        and the provisions of the GDPR concerning children&rsquo;s data.
+      </p>
+      <p>
+        Because the app collects no data from any user, it collects no data from
+        children. There is no advertising, no chat or messaging, no user-generated
+        content, no external links within gameplay and nothing to purchase. If you
+        believe a child has somehow provided personal information through this app,
+        please contact us and we will investigate promptly.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2 class="head"><span class="tile" aria-hidden="true">I<sub>1</sub></span> Security</h2>
+      <p>
+        Game state is held inside the app&rsquo;s private storage sandbox, which the
+        Android operating system isolates from other applications. Because we run no
+        servers and maintain no databases, there is no central store of user information
+        that could be breached or exposed.
+      </p>
+      <p>
+        Please note that data in an app sandbox may become accessible on a rooted or
+        otherwise modified device. Keeping your device updated and unmodified remains
+        the most effective protection.
+      </p>
+    </section>
+
+    <section id="retention">
+      <h2 class="head"><span class="tile" aria-hidden="true">J<sub>8</sub></span> Retention and deletion</h2>
+      <p>
+        Local game state is retained until you remove it. You remain in full control and
+        may erase it at any time in one of three ways:
+      </p>
+      <ul>
+        <li>Use the <strong>Reset progress</strong> option inside the app&rsquo;s
+            Settings screen and confirm. This clears levels, stars, scores, coins,
+            achievements and statistics.</li>
+        <li>Open Android <strong>Settings &rarr; Apps &rarr; Word Craft &rarr; Storage
+            &rarr; Clear data</strong>.</li>
+        <li>Uninstall the app. All local data is removed along with it.</li>
+      </ul>
+      <p>
+        Deletion is immediate and permanent. We keep no copies, so progress cleared in
+        any of these ways cannot be restored by us or by you.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2 class="head"><span class="tile" aria-hidden="true">K<sub>5</sub></span> Your rights</h2>
+      <p>
+        Privacy laws including the GDPR (EU and UK), the CCPA and CPRA (California) and
+        comparable regimes elsewhere give you rights to access, correct, delete, port
+        and restrict the processing of your personal data, and to object to that
+        processing.
+      </p>
+      <p>
+        We honour those rights in full. In practice there is nothing for us to act upon:
+        we hold no personal data about you, so there is nothing to disclose, correct,
+        export or erase on our side. We have never sold or shared personal information,
+        and we do not use any data for advertising, profiling or automated
+        decision-making. You are welcome to write to us at any time with a question or
+        a request.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2 class="head"><span class="tile" aria-hidden="true">L<sub>1</sub></span> Changes to this policy</h2>
+      <p>
+        If we change the way the app handles information, we will update this page and
+        revise the effective date shown at the top. Material changes will also be
+        reflected in the app&rsquo;s Google Play listing and its Data safety section
+        before the updated version is released.
+      </p>
+      <p>
+        Continuing to use Word Craft after such an update constitutes acceptance of the
+        revised policy. We recommend reviewing this page from time to time.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2 class="head"><span class="tile" aria-hidden="true">M<sub>3</sub></span> Contact us</h2>
+      <p>
+        Questions, concerns or requests regarding this policy or the app are welcome. We
+        aim to respond within 30 days.
+      </p>
+      <div class="card">
+        <dl class="pairs">
+          <dt>Email</dt>
+          <dd><a href="mailto:ramii67757@gmail.com?subject=Word%20Craft%20privacy%20enquiry">ramii67757@gmail.com</a></dd>
+          <dt>Company</dt>
+          <dd>Voxira Global LLC</dd>
+          <dt>Subject line</dt>
+          <dd>Word Craft privacy enquiry</dd>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <span>&copy; 2026 Voxira Global LLC. All rights reserved.</span>
+    <span>Word Craft &middot; Privacy Policy v1.0 &middot; 16 August 2026</span>
+  </div>
+</footer>
+
+<script>
+// Highlights the section currently in view. Nothing leaves this page.
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  var map = {};
+  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section'));
+  if (!('IntersectionObserver' in window) || !sections.length) return;
+
+  function setActive(id) {
+    links.forEach(function (a) {
+      a.classList.remove('active');
+      a.removeAttribute('aria-current');
+    });
+    if (map[id]) {
+      map[id].classList.add('active');
+      map[id].setAttribute('aria-current', 'true');
+    }
+  }
+
+  var visible = {};
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+    for (var i = 0; i < sections.length; i++) {
+      if (visible[sections[i].id]) { setActive(sections[i].id); return; }
+    }
+  }, { rootMargin: '-15% 0px -70% 0px', threshold: 0 });
+
+  sections.forEach(function (s) { observer.observe(s); });
+  setActive(sections[0].id);
+})();
+</script>
+
+</body>
+</html>
